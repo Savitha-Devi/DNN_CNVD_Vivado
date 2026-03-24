@@ -48,7 +48,17 @@ The implemented system follows a feedforward neural network architecture:
 
 ---
 
-## My Contributions
+## 👥 Team
+
+This project was carried out as part of a research internship at CNVD, VIT Chennai.
+
+- Savitha Devi V P  
+- Joshittha K  
+- Akhilesh Bharadhwaj S
+
+---
+
+## Team Contributions
 
 - Integrated MNIST dataset into FPGA workflow using `.mem` files  
 - Implemented fixed-point arithmetic for efficient hardware inference  
