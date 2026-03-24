@@ -162,7 +162,7 @@ The original implementation was adapted and modified for:
 ## Author
 
 Savitha Devi V P  
-B.Tech VLSI Design  
+B.Tech Electronics Engineering - VLSI Design and Technology
 VIT Chennai  
 
 ---
